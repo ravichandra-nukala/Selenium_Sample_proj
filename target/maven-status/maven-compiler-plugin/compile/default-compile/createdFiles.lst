@@ -1,0 +1,3 @@
+com\orangehrm\selenium\SelfHealingWebDriver.class
+com\orangehrm\gemini\GeminiClient.class
+com\orangehrm\pages\OrangeHRMLoginPage.class
